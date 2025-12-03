@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<title>Products</title>
+   <link
+      rel="stylesheet"
+      href="{{url_for('static',filename='style.css')}}"
+      
+    />
+</head>
+
+<body>
+    <h2>Products and SKUs</h2>
+
+    <table border="1">
+        <th>ID</th><th>Product</th><th>SKU</th>
+        
+        {% for product in products %}
+          <tr>
+            <td>{{ product.ID }}</td>
+            <td>{{ product.name }}</td>
+            <td>{{ product.sku }}</td>
+          </tr>
+        {% endfor %}
+    </table>
+
+    <div class="form_links">
+      <a class="form_link" href="{{ url_for('logout') }}">Logout</a>
+    </div>
+</body>
+
+</html>

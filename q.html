@@ -1,0 +1,85 @@
+Key Takeaways
+[Web Development in Flask: Build Your First Website]
+
+Key Takeaways
+
+
+Task 1
+
+Implement a User model using SqlAlchemy:
+
+Flask is a microframework which doesn’t include everything larger frameworks do.
+
+Flask-login is used to managed user logins.
+
+flask-sqlalchemy provides a database interface to flask
+
+Flask login’s Mixin class implements functions needed to monitor users.
+
+
+Task 2
+
+Use the Flask Login Package to add a Registration page: 
+
+The decorator @app route is used to map the URL to a view function. @app.route(‘/hotels/’)
+
+The URL map specifies the path to the function from the browser.
+
+The password is encrypted using the set_pwd command of the User object.
+
+The user is saved to the database using the SQLAlchemy object (db). db.session.add(user)
+
+The redirect command sends the user to a new page within the application.
+
+
+Task 3
+
+Create a Flask Login page to gather credentials:
+
+A current_user object is used to check if a user is already credentialed: current_user.is_authenticated
+
+The login_required decorator is used to require authentication to visit a view.
+
+The url_for is used to generate a link within a template.
+
+After the password is validated, the login_user function of flask login saves the user’s session information.
+
+The logout function removes the user session information, so the user is no longer authenticated.
+
+
+Task 4
+
+Create a list of products using a Flask template loop: 
+
+A Template contains static HTML along with special template instructions to include dynamic data.
+
+A for loop begins with {% and ends with %} : {% for product in products %}
+
+Data is displayed using {{ }}: <td>{{ product.ID }}</td>
+
+Dynamic data is sent to the template using render_template:return render_template("template.html", products=products)
+
+
+Task 5
+
+Style a Flask template with CSS:
+
+The CSS file is placed in the static directory.
+
+The CSS is included within the head tag of the Template file in a link element.
+
+The keyword static is used with the url_for command: <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+____________________
+
+Additional Resources: 
+
+https://flask-sqlalchemy.palletsprojects.com/en/3.0.x/quickstart/#create-the-tables
+ 
+
+https://flask-login.readthedocs.io/en/latest/
+
+https://flasklogin.readthedocs.io/en/latest/#flask_login.UserMixin
+
+https://pypi.org/project/Flask-Login/
+
